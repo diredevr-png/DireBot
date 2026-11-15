@@ -23,11 +23,13 @@ DireBot, put it up for download as your own, hand out a changed copy as
 DireBot, or take it apart to copy it, except where the law lets you
 anyway.
 
-DireBot stays free. If you'd like to say thanks, you can tip DireDevR on
-Ko-fi (https://ko-fi.com/diredevr). A tip is a gift: it doesn't buy
-DireBot or anything in it, unlocks nothing, gets you no extra help or
-promises, and isn't refunded by us. Ko-fi and its payment services handle
-it under their own terms. DireBot works the same whether you tip or not.
+**Supporting DireDevR.** Ko-fi tips, merch, Twitch subs and the sponsored
+link in the Support panel are all optional. They don't buy anything in
+DireBot: no features, no support and no say in what we build. Anything
+you buy or give there is between you and that site, under its terms.
+Beard Octane sponsors DireDevR and pays us for sales made with our code.
+It doesn't make, endorse or stand behind DireBot, and we don't make or
+stand behind its products.
 
 Some parts of DireBot are other people's open-source work. They stay
 under their own licences, listed in **Open-source licences**, and nothing

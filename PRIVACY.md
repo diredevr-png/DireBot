@@ -4,8 +4,9 @@ Last changed: 15 November 2026
 
 ## The short version
 
-DireBot runs on your PC. It has no accounts of ours, no ads, no
-analytics, no tracking and no crash reports. **Nothing you do in DireBot
+DireBot runs on your PC. It has no accounts of ours, no analytics, no
+tracking and no crash reports, and no ads except the sponsor link in the
+Support panel (see "The Support panel"). **Nothing you do in DireBot
 is sent to us (DireDevR).** What DireBot keeps stays in its data folder
 on your PC. What it sends goes only to the sites you connect, to do what
 you asked. We don't sell or share anyone's personal information, because
@@ -143,6 +144,24 @@ no tracking cookies, no advertising, nothing from other sites. When a
 video plays in Twitch's, YouTube's or TikTok's own player (clips and the
 clip queue), that player is their page and uses their cookies.
 
+## The Support panel
+
+The Support panel lists ways you can support DireDevR if you want to:
+Ko-fi, merch, Twitch subs, DireDevR's Discord, and a sponsored link to
+Beard Octane with our code DireDevR10. DireBot sends nothing to any of
+these sites when it shows the panel. A link opens that site in your
+browser only when you click it, and the site handles you under its own
+privacy policy. If you buy with our code, Beard Octane can tell us that a
+sale used the code.
+
+If you do tip, sub, order or join, that site tells us what it tells
+anyone in our place: Ko-fi, the name you use there, the amount, any
+message and your email if you let it; Twitch, your Twitch name and your
+sub; Fourthwall (the merch shop), your order and what it needs to get it
+to you; Discord, your Discord name and profile. We use that only to say
+thanks, help with your order, run the server and keep our own records,
+and never sell or share it.
+
 ## Your viewers
 
 DireBot only uses what Twitch, Kick and YouTube show everyone in your
@@ -166,15 +185,6 @@ recaps, queue and notes are left out - but the Log can still show
 viewers' names (for example "Sam followed"). Send it only if you're fine
 with us seeing that. We use it only to help you and delete it within 30
 days.
-
-## If you tip DireDevR
-
-Tipping on Ko-fi (Settings → Updates → Support DireBot) happens on
-Ko-fi's site, under Ko-fi's and its payment services' privacy policies,
-not in DireBot. Ko-fi tells us what it tells anyone you tip: the name you
-use there, the amount and any message you write, and your email if you
-let it. We use that only to say thanks and keep our own records, and
-never sell or share it. DireBot doesn't tell Ko-fi anything.
 
 ## Children
 
