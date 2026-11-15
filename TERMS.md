@@ -56,12 +56,11 @@ what DireBot works with. If one of them changes or turns off something
 DireBot uses, a feature can stop working, and we can't promise to bring
 it back.
 
-**Features that don't use a site's official tools.** A few features use
-something the site hasn't officially offered to apps. Today that's
-reading Kick chat (from the live feed kick.com's own page uses) and
-VALORANT stats (from HenrikDev's free API, which isn't Riot's). The
-panel says so where you switch them on. The site could change them, stop
-them, or object to them. Use them only if you're fine with that.
+**Features that don't use a site's official tools.** A feature can use
+something the site hasn't officially offered to apps. Today that's only
+reading Kick chat (from the live feed kick.com's own page uses). The
+panel says so where you switch it on. The site could change it, stop
+it, or object to it. Use it only if you're fine with that.
 
 ## 3. What you do with DireBot
 
